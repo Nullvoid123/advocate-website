@@ -1,0 +1,120 @@
+body{
+font-family:'Poppins',sans-serif;
+line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+background:#0b1c3d;
+}
+
+.navbar-brand{
+color:#d4af37;
+font-weight:bold;
+}
+
+.nav-link{
+color:white;
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#d4af37;
+}
+
+/* Hero */
+
+.hero{
+background:#0b1c3d;
+color:white;
+padding:100px 0;
+}
+
+.hero h1{
+font-size:45px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.hero p{
+margin-bottom:25px;
+}
+
+/* Buttons */
+
+.btn-gold{
+background:#d4af37;
+color:black;
+font-weight:bold;
+border:none;
+padding:10px 20px;
+}
+
+.btn-gold:hover{
+background:#b8962e;
+color:black;
+}
+
+/* Advocate Image */
+
+.advocate-img{
+max-width:350px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Sections */
+
+.section{
+padding:80px 0;
+}
+
+/* Cards */
+
+.practice-card{
+padding:30px;
+text-align:center;
+border:none;
+border-radius:10px;
+transition:0.3s;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.practice-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+
+.footer{
+background:#0b1c3d;
+color:white;
+padding:20px;
+}
+.whatsapp-float{
+
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:28px;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+z-index:1000;
+
+}
+.practice-card{
+padding:25px;
+margin-bottom:25px;
+text-align:center;
+border:none;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
